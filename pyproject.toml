@@ -1,0 +1,43 @@
+[build-system]
+requires = ["uv_build>=0.11.0,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+  "basedpyright>=1.29.1",
+  "dbnomics-fetcher-template @ git+https://git.nomics.world/dbnomics/dbnomics-fetcher-template.git",
+  "ruff>=0.4.10",
+]
+
+[project]
+name = "ail-fetcher"
+version = "0.0.1"
+description = "Fetch US layoff notices (WARN) by week and state from AI Layoffs (AIL)"
+authors = [{ name = "AI Layoffs", email = "hello@ailayoffs.org" }]
+license = "AGPL-3.0-or-later"
+license-files = ["LICENSE.md"]
+readme = "README.md"
+requires-python = ">=3.14"
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+]
+dependencies = [
+  "dbnomics-toolbox>=1.0.0",
+]
+
+[project.entry-points."dbnomics.fetchers.AIL"]
+FetcherDefinition = "ail_fetcher:AilFetcherDefinition"
+
+[project.urls]
+"Homepage" = "https://github.com/founden-bot/ail-dbnomics-fetcher"
+"Bug Tracker" = "https://github.com/founden-bot/ail-dbnomics-fetcher/issues"
+
+[tool.basedpyright]
+include = ["download.py", "convert.py", "src"]
+typeCheckingMode = "strict"
+
+[tool.ruff]
+extend = ".venv/share/dbnomics-fetcher-template/ruff.toml"
+line-length = 120
+src = ["download.py", "convert.py", "src"]

@@ -1,0 +1,9 @@
+*
+!/.python-version
+!/convert.py
+!/download.py
+!/LICENSE.md
+!/pyproject.toml
+!/README.md
+!/src
+!/uv.lock

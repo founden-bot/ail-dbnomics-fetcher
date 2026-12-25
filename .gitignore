@@ -1,0 +1,9 @@
+__pycache__/
+.env
+*.egg-info/
+*.pyc
+/*_report.json
+/converted-data/
+/dist/
+/downloader_state.json
+/source-data/

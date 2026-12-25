@@ -1,0 +1,11 @@
+# Changes here will be overwritten by Copier
+_commit: 4ae26c5
+_src_path: https://git.nomics.world/dbnomics/dbnomics-fetcher-template.git
+provider_code: AIL
+provider_name: AI Layoffs
+provider_slug: ail
+provider_url: https://ailayoffs.org/
+python_image_tag: 3.14-slim-trixie
+python_line_length: 120
+python_version: '3.14'
+

@@ -1,0 +1,4 @@
+include:
+  - project: dbnomics/dbnomics-fetcher-pipeline
+    ref: main
+    file: pipelines/fetcher.yml
